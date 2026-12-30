@@ -1,0 +1,208 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #100D0F;
+    color: white;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: #1B1518;
+    padding: 15px;
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    display: inline-block;
+    margin-right: 100px;
+}
+
+.logo span {
+    color: #B8324A;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.navbar a:hover {
+    color: #E45A70;
+}
+
+/* Main Layout */
+
+.row {
+    display: flex;
+    min-height: 500px;
+    margin: 30px;
+    background-color: #21171B;
+}
+
+/* Left Content */
+
+.leftcontent {
+    width: 60%;
+    padding: 60px;
+}
+
+.hey {
+    color: white;
+    font-size: 48px;
+    margin-top: 20px;
+}
+
+.hii {
+    color: #E45A70;
+    font-size: 18px;
+}
+
+.intro {
+    color: #E45A70;
+    line-height: 25px;
+}
+
+.tagline {
+    color: #E45A70;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.oops {
+    color: #CCCCCC;
+    line-height: 25px;
+}
+
+.more {
+    display: inline-block;
+    background-color: #B8324A;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* Right Content */
+
+.rightcontent {
+    width: 40%;
+    text-align: center;
+    padding: 30px;
+}
+
+.img {
+    width: 280px;
+    height: 350px;
+    margin-top: 35px;
+    border-radius: 10px;
+    border: 4px solid #B8324A;
+}
+
+/* Sections */
+
+.section {
+    background-color: #1B1518;
+    margin: 30px;
+    padding: 35px;
+}
+
+.wrap {
+    color: #E45A70;
+}
+
+.loop {
+    color: #E45A70;
+}
+
+.scoop {
+    color: #E45A70;
+}
+
+.detail {
+    color: white;
+    margin-top: 20px;
+    line-height: 25px;
+}
+
+/* Tables */
+
+.fine {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+.cream {
+    background-color: #632536;
+    color: white;
+    padding: 12px;
+}
+
+.ice {
+    background-color: #2A2024;
+    color: white;
+    padding: 12px;
+    line-height: 25px;
+}
+
+/* Skills */
+
+.wipe {
+    background-color: #39212A;
+    color: #F08A9A;
+    padding: 10px;
+    margin: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1B1518;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 768px) {
+
+    .row {
+        display: block;
+        margin: 10px;
+    }
+
+    .leftcontent,
+    .rightcontent {
+        width: auto;
+        padding: 20px;
+    }
+
+    .hey {
+        font-size: 35px;
+    }
+
+    .img {
+        width: 220px;
+        height: 280px;
+    }
+
+    .section {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .navbar a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+}
